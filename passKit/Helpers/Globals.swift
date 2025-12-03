@@ -12,9 +12,9 @@ import UIKit
 public final class Globals {
     public static let bundleIdentifier: String = {
         #if BETA
-            return "me.mssun.passforiosbeta"
+            return "me.mssun.passtforiosbeta"
         #else
-            return "me.mssun.passforios"
+            return "me.mssun.passtforios"
         #endif
     }()
 
@@ -41,7 +41,7 @@ public final class Globals {
     public static let pgpKeyPassphrase = "pgpKeyPassphrase"
 
     public static let gitSignatureDefaultName = "Pass for iOS"
-    public static let gitSignatureDefaultEmail = "user@passforios"
+    public static let gitSignatureDefaultEmail = "user@passtforios"
 
     public static let passwordDots = "••••••••••••"
     public static let oneTimePasswordDots = "••••••"
